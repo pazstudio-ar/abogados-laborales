@@ -32,7 +32,8 @@ h2{font-size:clamp(2rem,4.8vw,3rem)}
 .marca .sello{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--cobre);display:grid;place-items:center;color:var(--cobre)}
 .marca b{display:block;font:400 1.35rem/1 var(--s);color:var(--cobre);letter-spacing:.06em}
 .marca small{display:block;font-size:.78rem;color:var(--gris);font-style:italic}
-.redes{display:flex;gap:8px}
+.redes{display:flex;gap:8px;flex:none}
+@media(max-width:560px){.marca small{display:none}.marca b{font-size:1.1rem}.marca .sello{width:40px;height:40px}}
 .redes a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff}
 .redes svg{width:22px;height:22px}
 .redes .wa{background:#25D366}
